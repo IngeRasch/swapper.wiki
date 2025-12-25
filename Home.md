@@ -1,7 +1,7 @@
 # 01. Installation
 ## 01.01 Native Foundry VTT
-1. Open **Foundry VTT**
-2. Go to the tab: **Add-on Modules**
+1. Open **Foundry VTT**.
+2. Go to the tab: **Add-on Modules**.
 3. Click the button **Install Module** → A new window opens.
 4. Find the text-box labelled **Manifest URL** at the bottom of this new window.
 5. Paste https://github.com/IngeRasch/swapper/releases/latest/download/module.json into the text box and press **Install**.
