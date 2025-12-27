@@ -20,7 +20,7 @@ This module works like this:
 2. If a token's rotation changes, a rotation-to-filesuffix table is consulted.
 3. The closest entry in the table is determined and the tokens Image Path is updated.
 
-Example:
+**Example:**
 
 If a token has a rotation of 45 degrees and an Image Path _/folder/characterArt_**west**.webp_, and is rotated to 87 degrees, and the closest table entry is "90, north", the token's Image Path is changed to _/folder/characterArt_**north**.webp_.
 
