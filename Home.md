@@ -50,6 +50,7 @@ Setting this to ON will tell the module to try to swap the image on all token, e
 
 <img width="812" height="686" alt="Game_Settings" src="https://github.com/user-attachments/assets/f6d17d79-b554-4774-a487-44a37a315935" />
 
+
 ### 03.01.02. Configure Global Rotation File Suffixes
 Also under **Game Settings** → **Configure Settings**, click the button labelled **Rotation File Suffixes**.
 A table editor opens where you can:
@@ -58,6 +59,7 @@ A table editor opens where you can:
 * Restore default table.
 
 <img width="813" height="686" alt="Game_Settings_Configure_Global_Rotation_File_Suffixes" src="https://github.com/user-attachments/assets/3ca12f7f-14c8-4ffb-9dd2-5acbe08f45c1" />
+
 
 **Please note that the underscore should not be entered into the table!**
 Duplicate rotations in the matrix are not allowed.
@@ -79,6 +81,7 @@ There should now be a box containing options for **Swap Token Image on Rotation*
 
 <img width="434" height="986" alt="Token_Configuration" src="https://github.com/user-attachments/assets/967ea071-a881-4859-8f4a-4c3e2237ee03" />
 
+
 ### 03.02.02. Override Global Settings
 This toggle is used to tell the module to not change images on this token, even if **Enable Global Swapping** is **enabled** in the game settings.
 Useful if this specific token does not have images to represent different rotations.
@@ -94,6 +97,7 @@ Click the button labelled **Rotation File Suffixes** to bring up a table editor 
 * Restore default table.
 
 <img width="431" height="981" alt="Token_Configuration_Configure_Token_Specific_Rotation_File_Suffixes" src="https://github.com/user-attachments/assets/cc26a8a4-b072-4db4-9a8b-5fad8cc39f35" />
+
 
 **Please note that the underscore should not be entered into the table!**
 Duplicate rotations in the matrix are not allowed.
