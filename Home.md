@@ -62,6 +62,7 @@ A table editor opens where you can:
 
 
 **Please note that the underscore should not be entered into the table!**
+
 Duplicate rotations in the matrix are not allowed.
 Rotations outside 0–359° are normalized automatically.
 
