@@ -18,7 +18,7 @@ Remember to active the module inside Foundry VTT, **Game Settings** → **Manage
 This module works like this:
 1. It monitors tokens.
 2. If a token's rotation changes, the token's Image Path is checked.
-3. If there is a filename matching the configured rotation, the filename is replaced.
+3. If there is a filename with a suffix matching the configured rotation, the filename is replaced.
 
 ## 02.02 What is this file suffix thing?
 Ok, so how does the module know if a filename matches a given rotation?
