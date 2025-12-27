@@ -75,7 +75,7 @@ A table editor opens where you can:
 Duplicate rotations in the matrix are not allowed.
 Rotations outside 0–359° are normalized automatically.
 
-Example:
+**Example:**
 * 0° →  _south
 * 90° → _east
 * 180° → _north
@@ -115,7 +115,7 @@ Click the button labelled **Rotation File Suffixes** to bring up a table editor 
 Duplicate rotations in the matrix are not allowed.
 Rotations outside 0–359° are normalized automatically.
 
-Example:
+**Example:**
 * 0° → _Down
 * 90° → _Left
 * 180° → _Up
