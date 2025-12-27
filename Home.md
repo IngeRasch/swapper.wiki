@@ -17,8 +17,11 @@ Remember to active the module inside Foundry VTT, **Game Settings** → **Manage
 ## 02.01 How the module works
 This module works like this:
 1. It monitors tokens.
-2. If a token's rotation changes, the token's Image Path is checked.
-3. If there is a filename with a suffix matching the configured rotation, the filename is replaced.
+2. If a token's rotation changes, a rotation-to-filesuffix table is consulted.
+3. The closest entry in the table is determined and the tokens Image Path is updated.
+
+Example:
+If a token has a rotation of 45 degrees and an Image Path _/folder/characterArt_west.webp_, and is rotated to 87 degrees, and the closest table entry is "90, north", the token's Image Path is changed to _/folder/characterArt_north.webp_
 
 ## 02.02 What is this file suffix thing?
 Ok, so how does the module know if a filename matches a given rotation?
