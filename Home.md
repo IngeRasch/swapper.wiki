@@ -8,7 +8,7 @@
 
 <img width="692" height="678" alt="Installation" src="https://github.com/user-attachments/assets/8562e666-ee5d-43fd-81c3-30b8783ed0b5" />
 
-Remember to active the module inside Foundry VTT, **Game Settings** → **Module Management**.
+Remember to active the module inside Foundry VTT, **Game Settings** → **Manage Modules**.
 
 <img width="739" height="687" alt="Module_Management" src="https://github.com/user-attachments/assets/71230a5b-cb88-4be0-9a42-c132dd4f375d" />
 
