@@ -72,10 +72,11 @@ Duplicate rotations in the matrix are not allowed.
 Rotations outside 0–359° are normalized automatically.
 
 Example:
-* 0° → _north _(If the character rotation is closest to 0, the module will change token_imge_previous to token_image_north)_
-* 90° → _east _(If the character rotation is closest to 90, the module will change token_imge_previous to token_image_east)_
-* 180° → _south _(If the character rotation is closest to 180, the module will change token_imge_previous to token_image_south)_
-* 270° → _west _(If the character rotation is closest to 270, the module will change token_imge_previous to token_image_west)_
+* 0° →  _south
+* 90° → _east
+* 180° → _north
+* 270° → _west
+So in this example, if the character rotation is closest to 180, the module will try to change token_imge**_previous**.png to token_image**_north**.png
 
 This matrix applies to all tokens unless overridden on a specific token, in the **Token Configuration** menu, which is reachable when i.e. right-clicking a token and selecting the gear icon.
 
