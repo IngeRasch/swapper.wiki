@@ -76,6 +76,7 @@ Example:
 * 90° → _east
 * 180° → _north
 * 270° → _west
+
 So in this example, if the character rotation is closest to 180, the module will try to change token_imge**_previous**.png to token_image**_north**.png
 
 This matrix applies to all tokens unless overridden on a specific token, in the **Token Configuration** menu, which is reachable when i.e. right-clicking a token and selecting the gear icon.
