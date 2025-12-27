@@ -5,6 +5,7 @@
 3. Click the button **Install Module** → A new window opens.
 4. Find the text-box labelled **Manifest URL** at the bottom of this new window.
 5. Paste https://github.com/IngeRasch/swapper/releases/latest/download/module.json into the text box and press **Install**.
+<img width="1385" height="1356" alt="Installation" src="https://github.com/user-attachments/assets/8562e666-ee5d-43fd-81c3-30b8783ed0b5" />
 
 # 02. A quick introduction
 ## 02.01 How the module works
